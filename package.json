@@ -1,0 +1,42 @@
+{
+	"name": "chromium-migration",
+	"version": "0.1.0",
+	"private": true,
+	"description": "A migration tool for Chromium browser profiles",
+	"license": "MIT",
+	"author": "Alexey Immoreev",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/luixo/chromium-migration.git"
+	},
+	"type": "module",
+	"scripts": {
+		"deps": "knip",
+		"format": "oxfmt --write",
+		"format:verify": "oxfmt --check",
+		"lint": "oxlint",
+		"lint:fix": "oxlint --fix",
+		"oxiul:verify": "oxiul verify",
+		"typecheck": "bun check",
+		"workflows": "oxiul workflows --verify",
+		"workflows:generate": "oxiul workflows --generate"
+	},
+	"devDependencies": {
+		"@oxiul/configs": "0.4.2",
+		"@types/bun": "1.4.5",
+		"eslint-plugin-package-json": "^1.14.0",
+		"knip": "6.43.0",
+		"oxfmt": "0.75.0",
+		"oxlint": "1.90.0",
+		"oxlint-plugin-eslint": "^1.88.0",
+		"oxlint-tsgolint": "7.0.2005",
+		"typescript": "7.0.2"
+	},
+	"engines": {
+		"node": "26"
+	},
+	"packageManager": "bun@1.4.5",
+	"trustedDependencies": [
+		"@oxiul/configs"
+	]
+}
