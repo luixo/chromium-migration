@@ -12,14 +12,21 @@
 	"type": "module",
 	"scripts": {
 		"deps": "knip",
+		"dev": "bun src/index.ts",
 		"format": "oxfmt --write",
 		"format:verify": "oxfmt --check",
 		"lint": "oxlint",
 		"lint:fix": "oxlint --fix",
 		"oxiul:verify": "oxiul verify",
+		"test": "bun test",
 		"typecheck": "bun check",
 		"workflows": "oxiul workflows --verify",
 		"workflows:generate": "oxiul workflows --generate"
+	},
+	"dependencies": {
+		"@inquirer/prompts": "^8.8.1",
+		"@zip.js/zip.js": "^2.25.1",
+		"cmd-ts": "^0.15.0"
 	},
 	"devDependencies": {
 		"@oxiul/configs": "0.4.2",
